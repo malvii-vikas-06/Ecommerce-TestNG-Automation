@@ -1,35 +1,47 @@
-# 🛒 E-Commerce TestNG Automation Framework
-
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,30:003B73,70:007EA7,100:00D4AA&height=250&section=header&text=E-Commerce%20Automation&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=JAVA%20%7C%20MAVEN%20%7C%20TESTNG%20%7C%20SOFTWARE%20TESTING&descAlignY=57&descSize=15" width="100%" alt="Project Banner"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=00B8D9&center=true&vCenter=true&width=800&lines=E-Commerce+TestNG+Automation+Framework;Automated+Functional+Testing;14+Test+Cases+%7C+5+Functional+Modules;Positive+%26+Negative+Testing;Java+Object-Oriented+Programming;Quality+Through+Intelligent+Testing" alt="Animated Project Introduction"/>
+
+<br>
 
 ![Java](https://img.shields.io/badge/Java-17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Maven](https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![TestNG](https://img.shields.io/badge/TestNG-7.10.2-25A162?style=for-the-badge)
 ![Eclipse](https://img.shields.io/badge/Eclipse_IDE-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
 
-![Test Cases](https://img.shields.io/badge/Automated_Tests-14-blue?style=flat-square)
-![Positive Tests](https://img.shields.io/badge/Positive_Tests-06-success?style=flat-square)
-![Negative Tests](https://img.shields.io/badge/Negative_Tests-08-red?style=flat-square)
-![Modules](https://img.shields.io/badge/Functional_Modules-05-orange?style=flat-square)
+![Testing](https://img.shields.io/badge/DOMAIN-SOFTWARE_TESTING-0078D4?style=flat-square)
+![Architecture](https://img.shields.io/badge/ARCHITECTURE-OOP-00B8D9?style=flat-square)
+![Project](https://img.shields.io/badge/PROJECT-SPRINT_02-00A878?style=flat-square)
 
-### Java-Based Functional Testing | Maven | TestNG | OOP
+<br>
 
-*A structured e-commerce testing project demonstrating business logic validation, automated test execution, positive and negative testing, and boundary value analysis.*
+**A structured Java-based testing framework demonstrating business logic validation, automated test execution and systematic software quality verification.**
 
-[Project Documentation](docs/Ecommerce_Project_Documentation.pdf) •
-[Test Cases](#-08--automated-test-cases) •
-[Execution Guide](#-12--installation-and-execution) •
-[Developer](#-17--developer)
+<br>
+
+[![Documentation](https://img.shields.io/badge/PROJECT-DOCUMENTATION-0078D4?style=for-the-badge&logo=googledocs&logoColor=white)](docs/Ecommerce_Project_Documentation.pdf)
+[![Source Code](https://img.shields.io/badge/EXPLORE-SOURCE_CODE-181717?style=for-the-badge&logo=github)](src)
+[![Portfolio](https://img.shields.io/badge/DEVELOPER-PORTFOLIO-00A878?style=for-the-badge&logo=googlechrome&logoColor=white)](https://malvii-vikas-06.github.io/)
+
+<br>
+
+[Overview](#01--project-overview) •
+[Architecture](#06--system-architecture) •
+[Test Cases](#08--automated-test-cases) •
+[Execution](#12--installation-and-execution) •
+[Developer](#17--developer)
 
 </div>
 
 ---
 
-## 📌 01 / Project Overview
+## 01 / Project Overview
 
-The E-Commerce TestNG Automation Framework is a Java-based software testing project designed to validate the fundamental functionalities of an e-commerce application.
+The E-Commerce TestNG Automation Framework is a Java-based software testing project designed to validate fundamental e-commerce functionalities using automated functional testing.
 
-The project implements five functional modules:
+The application implements five functional modules:
 
 - User Login
 - User Registration
@@ -37,43 +49,80 @@ The project implements five functional modules:
 - Payment Validation
 - User Logout
 
-The application uses Java Object-Oriented Programming principles to separate business logic, user information, and automated testing.
+The project uses Java Object-Oriented Programming principles to separate user information, business logic and automated testing.
 
-TestNG is used to verify actual results against expected results, while Apache Maven manages project dependencies, compilation, test execution, and report generation.
+TestNG verifies actual results against expected results, while Apache Maven manages dependencies, compilation, test execution and report generation.
 
-> This project focuses on method-level functional testing. It does not require a browser, graphical interface, database, or external e-commerce website.
+> **Quality is not an assumption. It is verified through testing.**
 
----
-
-## 🎯 02 / Project Objectives
-
-- Understand the fundamentals of software testing.
-- Implement automated functional test cases.
-- Validate positive and negative input conditions.
-- Perform boundary value analysis.
-- Understand TestNG annotations and assertions.
-- Implement Object-Oriented Programming concepts.
-- Manage dependencies using Apache Maven.
-- Generate automated test execution reports.
-- Identify incorrect application behaviour through assertions.
-- Improve code maintainability and reusability.
+This project focuses on method-level functional testing without requiring a browser, graphical interface, database or external e-commerce website.
 
 ---
 
-## 📊 03 / Project Statistics
+## 02 / Project Objectives
+
+| Objective | Implementation |
+|---|---|
+| Functional Validation | Verify application business logic |
+| Test Automation | Execute automated TestNG test cases |
+| Positive Testing | Validate acceptable input conditions |
+| Negative Testing | Verify rejection of invalid inputs |
+| Boundary Analysis | Test minimum and maximum product limits |
+| OOP Implementation | Apply reusable class-based architecture |
+| Build Management | Manage dependencies through Maven |
+| Result Analysis | Compare actual and expected outcomes |
+| Documentation | Maintain structured technical documentation |
+
+---
+
+## 03 / Project Statistics
 
 <div align="center">
 
-| Total Modules | Automated Tests | Positive Tests | Negative Tests |
-|:-------------:|:---------------:|:--------------:|:--------------:|
-| 05 | 14 | 06 | 08 |
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=1200&color=00B8D9&center=true&vCenter=true&width=600&lines=TEST+AUTOMATION+DASHBOARD;FUNCTIONAL+VALIDATION+METRICS" alt="Dashboard Animation"/>
+
+<table>
+<tr>
+<td align="center" width="25%">
+<img src="https://img.icons8.com/fluency/96/module.png" width="45" alt="Modules"/>
+<h1>05</h1>
+<b>Functional Modules</b>
+</td>
+<td align="center" width="25%">
+<img src="https://img.icons8.com/fluency/96/test-passed.png" width="45" alt="Tests"/>
+<h1>14</h1>
+<b>Automated Tests</b>
+</td>
+<td align="center" width="25%">
+<img src="https://img.icons8.com/fluency/96/ok.png" width="45" alt="Positive"/>
+<h1>06</h1>
+<b>Positive Tests</b>
+</td>
+<td align="center" width="25%">
+<img src="https://img.icons8.com/fluency/96/cancel.png" width="45" alt="Negative"/>
+<h1>08</h1>
+<b>Negative Tests</b>
+</td>
+</tr>
+</table>
 
 </div>
 
-### Test Case Distribution
+### Automated Test Distribution
+
+```mermaid
+pie showData
+    title Functional Test Distribution
+    "Login" : 4
+    "Registration" : 4
+    "Product Validation" : 4
+    "Logout" : 2
+```
+
+### Module-wise Testing Matrix
 
 | Module | Positive | Negative | Total | Testing Type |
-|--------|:--------:|:--------:|:-----:|--------------|
+|---|:---:|:---:|:---:|---|
 | Login | 1 | 3 | 4 | Automated |
 | Registration | 1 | 3 | 4 | Automated |
 | Product Validation | 3 | 1 | 4 | Automated |
@@ -81,29 +130,56 @@ TestNG is used to verify actual results against expected results, while Apache M
 | Logout | 1 | 1 | 2 | Automated |
 | **Total** | **6** | **8** | **14** | **TestNG** |
 
-### Automated Test Distribution
+### Visual Test Distribution
 
 ```text
-Login          ████████████████████  4
-Registration   ████████████████████  4
-Products       ████████████████████  4
-Logout         ██████████            2
-Payment                              0
+LOGIN          ████████████████████  04
+REGISTRATION   ████████████████████  04
+PRODUCTS       ████████████████████  04
+LOGOUT         ██████████            02
+PAYMENT                              00
 ```
 
-Payment validation is implemented in the application but is not included in the current automated test suite.
+### Testing Classification
+
+```mermaid
+pie showData
+    title Positive vs Negative Testing
+    "Positive Tests" : 6
+    "Negative Tests" : 8
+```
+
+<div align="center">
+
+![Positive](https://img.shields.io/badge/POSITIVE_TESTS-42.86%25-00A878?style=for-the-badge)
+![Negative](https://img.shields.io/badge/NEGATIVE_TESTS-57.14%25-F59E0B?style=for-the-badge)
+
+</div>
+
+Payment validation is implemented but is not included in the current automated test suite.
 
 ---
 
-## 🛠️ 04 / Technology Stack
+## 04 / Technology Stack
 
-| Technology | Version | Purpose |
-|------------|---------|---------|
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,maven,eclipse,git,github&theme=dark" alt="Technology Stack"/>
+
+<br>
+
+<img src="https://img.shields.io/badge/TestNG-Automation_Framework-25A162?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OOP-Class_Based_Architecture-0078D4?style=for-the-badge"/>
+
+</div>
+
+| Technology | Version | Responsibility |
+|---|---|---|
 | Java | 17 | Application development |
-| TestNG | 7.10.2 | Automated testing framework |
-| Apache Maven | Maven 3.x recommended | Build and dependency management |
-| Maven Compiler Plugin | 3.13.0 | Java source compilation |
-| Maven Surefire Plugin | 3.2.5 | Automated test execution |
+| TestNG | 7.10.2 | Automated testing |
+| Apache Maven | 3.x recommended | Build and dependency management |
+| Maven Compiler Plugin | 3.13.0 | Source code compilation |
+| Maven Surefire Plugin | 3.2.5 | Test execution |
 | SLF4J Simple | 1.7.36 | Logging |
 | Eclipse IDE | — | Development environment |
 | Git | — | Version control |
@@ -111,7 +187,7 @@ Payment validation is implemented in the application but is not included in the 
 
 ---
 
-## 📂 05 / Project Structure
+## 05 / Project Structure
 
 ```text
 Ecommerce-TestNG-Automation/
@@ -142,25 +218,27 @@ Ecommerce-TestNG-Automation/
 ### File Responsibilities
 
 | File | Description |
-|------|-------------|
-| `User.java` | Stores username, email and password using encapsulation. |
-| `Ecommerce.java` | Abstract parent class defining application operations. |
-| `EcommerceService.java` | Implements the business logic and validation conditions. |
-| `EcommerceTest.java` | Contains all 14 automated TestNG test cases. |
-| `pom.xml` | Configures Maven dependencies, Java version and build plugins. |
-| `.gitignore` | Excludes generated files and local IDE configuration. |
-| `docs/` | Contains detailed project documentation. |
-| `README.md` | Explains project functionality and execution. |
+|---|---|
+| `User.java` | Stores user information using encapsulation |
+| `Ecommerce.java` | Defines abstract application operations |
+| `EcommerceService.java` | Implements validation and business logic |
+| `EcommerceTest.java` | Contains 14 automated TestNG tests |
+| `pom.xml` | Configures Maven dependencies and build plugins |
+| `.gitignore` | Excludes generated files and IDE configuration |
+| `docs/` | Contains technical documentation |
+| `README.md` | Explains project functionality |
 
 ---
 
-## 🏗️ 06 / System Architecture
+## 06 / System Architecture
+
+### Application Architecture
 
 ```mermaid
 flowchart TD
-    A[Maven Build] --> B[TestNG Framework]
+    A[Apache Maven] --> B[TestNG Framework]
     B --> C[EcommerceTest.java]
-    C --> D[Ecommerce.java]
+    C --> D[Ecommerce Abstract Class]
     D --> E[EcommerceService.java]
     E --> F[User.java]
 
@@ -173,28 +251,96 @@ flowchart TD
     G --> L[Boolean Result]
     H --> L
     I --> L
-    J --> L
     K --> L
 
-    L --> M[Expected vs Actual Result]
+    J --> P[Manual Verification]
+
+    L --> M[TestNG Assertions]
     M --> N[Test Execution Report]
+
+    classDef build fill:#003B73,color:#fff,stroke:#00B8D9
+    classDef logic fill:#075985,color:#fff,stroke:#38BDF8
+    classDef success fill:#047857,color:#fff,stroke:#34D399
+    classDef manual fill:#B45309,color:#fff,stroke:#FBBF24
+
+    class A,B,C build
+    class D,E,F,G,H,I,K logic
+    class L,M,N success
+    class J,P manual
 ```
 
-### Object-Oriented Programming Concepts
+### Object-Oriented Class Architecture
+
+```mermaid
+classDiagram
+    class User {
+        -String username
+        -String email
+        -String password
+        +getUsername()
+        +getEmail()
+        +getPassword()
+        +setUsername()
+        +setEmail()
+        +setPassword()
+    }
+
+    class Ecommerce {
+        <<abstract>>
+        +login() boolean
+        +register() boolean
+        +product() boolean
+        +payment() boolean
+        +logout() boolean
+    }
+
+    class EcommerceService {
+        +login() boolean
+        +register() boolean
+        +product() boolean
+        +payment() boolean
+        +logout() boolean
+    }
+
+    class EcommerceTest {
+        +beforeTest()
+        +afterTest()
+        +testLogin1()
+        +testRegister1()
+        +testProduct1()
+        +testLogout1()
+    }
+
+    Ecommerce <|-- EcommerceService
+    EcommerceService *-- User
+    EcommerceTest --> Ecommerce
+```
+
+### OOP Concepts
+
+<div align="center">
+
+![Encapsulation](https://img.shields.io/badge/01-ENCAPSULATION-003B73?style=for-the-badge)
+![Abstraction](https://img.shields.io/badge/02-ABSTRACTION-0078D4?style=for-the-badge)
+![Inheritance](https://img.shields.io/badge/03-INHERITANCE-007EA7?style=for-the-badge)
+![Polymorphism](https://img.shields.io/badge/04-POLYMORPHISM-00A878?style=for-the-badge)
+
+</div>
 
 | Concept | Implementation |
-|---------|----------------|
-| Encapsulation | Private fields with getters and setters in User.java |
-| Abstraction | Abstract methods declared in Ecommerce.java |
+|---|---|
+| Encapsulation | Private fields with getters and setters |
+| Abstraction | Abstract methods in Ecommerce.java |
 | Inheritance | EcommerceService extends Ecommerce |
-| Polymorphism | Parent reference invokes overridden child methods |
+| Polymorphism | Parent reference invokes child methods |
 | Composition | EcommerceService contains a User object |
 | Constructor | Initializes user information |
-| Method Overriding | Implements abstract application methods |
+| Method Overriding | Implements abstract methods |
 
-### Abstract Class
+<details>
+<summary><b>Explore the Abstract Class Implementation</b></summary>
 
-The Ecommerce abstract class defines the required operations:
+<br>
 
 ```java
 public abstract class Ecommerce {
@@ -214,91 +360,133 @@ public abstract class Ecommerce {
 }
 ```
 
-### Runtime Polymorphism
+</details>
+
+<details>
+<summary><b>Understand Runtime Polymorphism</b></summary>
+
+<br>
 
 ```java
 private Ecommerce service = new EcommerceService();
 ```
 
-Here:
+- Ecommerce is the parent class.
+- service is the reference variable.
+- new EcommerceService() creates the child-class object.
+- The parent reference invokes the overridden methods of the child class.
 
-- `Ecommerce` is the parent class.
-- `service` is the reference variable.
-- `new EcommerceService()` creates the child-class object.
-- The parent reference calls the overridden methods implemented by EcommerceService.
+</details>
 
 ---
 
-## ⚙️ 07 / Functional Modules and Validation Conditions
+## 07 / Functional Modules
 
-### 7.1 User Login
+```mermaid
+flowchart LR
+    A[E-Commerce] --> B[Login]
+    A --> C[Registration]
+    A --> D[Products]
+    A --> E[Payment]
+    A --> F[Logout]
 
-The login module compares the supplied username and password with the stored sample user credentials.
+    B --> G[TestNG]
+    C --> G
+    D --> G
+    F --> G
+    E --> H[Manual Tests]
+
+    style A fill:#003B73,color:#fff
+    style G fill:#047857,color:#fff
+    style H fill:#B45309,color:#fff
+```
+
+<details>
+<summary><b>MODULE 01 — User Login</b></summary>
+
+<br>
+
+![Module](https://img.shields.io/badge/MODULE-LOGIN-0078D4?style=for-the-badge)
+![Tests](https://img.shields.io/badge/AUTOMATED_TESTS-04-00A878?style=for-the-badge)
+
+The login module verifies the supplied username and password against stored sample credentials.
+
+```mermaid
+flowchart TD
+    A[Enter Credentials] --> B{Username Matches?}
+    B -->|No| E[Return false]
+    B -->|Yes| C{Password Matches?}
+    C -->|Yes| D[Return true]
+    C -->|No| E
+
+    style D fill:#047857,color:#fff
+    style E fill:#B91C1C,color:#fff
+```
+
+| Username | Password | Output | Explanation |
+|---|---|:---:|---|
+| Correct | Correct | true | Both credentials match |
+| Correct | Incorrect | false | Password mismatch |
+| Incorrect | Correct | false | Username mismatch |
+| Empty | Empty | false | Invalid credentials |
 
 Both credentials must match for successful login.
 
-#### Validation Logic
+</details>
 
-```text
-Username matches AND Password matches
-                 |
-                 v
-              true
+<details>
+<summary><b>MODULE 02 — User Registration</b></summary>
+
+<br>
+
+![Module](https://img.shields.io/badge/MODULE-REGISTRATION-0078D4?style=for-the-badge)
+![Tests](https://img.shields.io/badge/AUTOMATED_TESTS-04-00A878?style=for-the-badge)
+
+### Validation Rules
+
+- Username must not be empty.
+- Email must contain the @ symbol.
+- Email must contain a dot.
+- Password must contain at least six characters.
+
+```mermaid
+flowchart TD
+    A[Registration Details] --> B{Username Valid?}
+    B -->|Yes| C{Email Contains Required Symbols?}
+    C -->|Yes| D{Password Length at Least 6?}
+    D -->|Yes| E[Return true]
+    B -->|No| F[Return false]
+    C -->|No| F
+    D -->|No| F
+
+    style E fill:#047857,color:#fff
+    style F fill:#B91C1C,color:#fff
 ```
 
-If either credential is incorrect, the method returns `false`.
+| Username | Email | Password | Expected |
+|---|---|---|:---:|
+| testuser | test@example.com | Test123 | true |
+| Empty | Empty | Empty | false |
+| testuser | testexample.com | Test123 | false |
+| testuser | test@example.com | 123 | false |
+| testuser | test@example | Test123 | false |
+| testuser | test@example.com | 123456 | true |
 
-| Username | Password | Return Value | Explanation |
-|----------|----------|:------------:|-------------|
-| Correct | Correct | `true` | Both credentials match. |
-| Correct | Incorrect | `false` | Password validation fails. |
-| Incorrect | Correct | `false` | Username validation fails. |
-| Empty | Empty | `false` | Credentials do not match. |
+The final two rows illustrate additional validation conditions rather than separate tests in the existing automated suite.
 
----
+Registration does not permanently save user accounts.
 
-### 7.2 User Registration
+</details>
 
-The registration module validates basic user information before returning a registration result.
+<details>
+<summary><b>MODULE 03 — Product Validation</b></summary>
 
-#### Registration Conditions
+<br>
 
-1. Username must not be empty.
-2. Email must contain the `@` symbol.
-3. Email must contain a dot (`.`).
-4. Password must contain at least six characters.
+![Module](https://img.shields.io/badge/MODULE-PRODUCT_VALIDATION-0078D4?style=for-the-badge)
+![Tests](https://img.shields.io/badge/AUTOMATED_TESTS-04-00A878?style=for-the-badge)
 
-All required conditions must be satisfied.
-
-#### Illustrative Inputs
-
-| Username | Email | Password | Expected Result |
-|----------|-------|----------|:---------------:|
-| testuser | test@example.com | Test123 | `true` |
-| Empty | Empty | Empty | `false` |
-| testuser | testexample.com | Test123 | `false` |
-| testuser | test@example.com | 123 | `false` |
-| testuser | test@example | Test123 | `false` |
-| testuser | test@example.com | 123456 | `true` |
-
-The last two rows illustrate additional validation conditions and are not separate tests in the existing 14-test suite.
-
-A successful result indicates that basic validation passed. It does not create or save an account in a database.
-
----
-
-### 7.3 Product Validation
-
-The product module validates product IDs within a predefined range.
-
-#### Valid Product Range
-
-```text
-Minimum Product ID : 1
-Maximum Product ID : 30
-```
-
-#### Java Condition
+### Java Validation Condition
 
 ```java
 if (productId >= 1 && productId <= 30) {
@@ -308,40 +496,45 @@ if (productId >= 1 && productId <= 30) {
 }
 ```
 
-#### Product Validation Results
+### Boundary Visualization
 
-| Product ID | Expected Result | Explanation |
-|:----------:|:---------------:|-------------|
-| -1 | `false` | Negative product ID |
-| 0 | `false` | Below minimum boundary |
-| 1 | `true` | Minimum valid boundary |
-| 15 | `true` | Valid intermediate value |
-| 30 | `true` | Maximum valid boundary |
-| 31 | `false` | Above maximum boundary |
-| 100 | `false` | Outside permitted range |
+```mermaid
+flowchart LR
+    A["0 — Invalid"] --> B["1 — Minimum"]
+    B --> C["15 — Valid"]
+    C --> D["30 — Maximum"]
+    D --> E["31 — Invalid"]
 
-The current automated suite specifically tests IDs 1, 15, 30 and 31.
-
-#### Boundary Value Analysis
-
-```text
-INVALID       VALID PRODUCT RANGE        INVALID
-
-   0       1 ------------------- 30        31
-   ✗       ✓                     ✓         ✗
-           ↑                     ↑
-       Minimum               Maximum
+    style A fill:#B91C1C,color:#fff
+    style B fill:#047857,color:#fff
+    style C fill:#047857,color:#fff
+    style D fill:#047857,color:#fff
+    style E fill:#B91C1C,color:#fff
 ```
 
-The module validates product IDs rather than retrieving actual products from an inventory.
+| Product ID | Expected | Explanation |
+|:---:|:---:|---|
+| -1 | false | Negative product ID |
+| 0 | false | Below minimum boundary |
+| 1 | true | Minimum valid boundary |
+| 15 | true | Valid intermediate value |
+| 30 | true | Maximum valid boundary |
+| 31 | false | Above maximum boundary |
+| 100 | false | Outside permitted range |
 
----
+The current automated suite tests product IDs 1, 15, 30 and 31.
 
-### 7.4 Payment Validation
+The module validates numeric IDs rather than retrieving actual products from inventory.
 
-The payment module checks whether the entered payment amount matches the total amount.
+</details>
 
-#### Java Condition
+<details>
+<summary><b>MODULE 04 — Payment Validation</b></summary>
+
+<br>
+
+![Module](https://img.shields.io/badge/MODULE-PAYMENT-0078D4?style=for-the-badge)
+![Testing](https://img.shields.io/badge/TESTING-MANUAL_SCENARIOS-F59E0B?style=for-the-badge)
 
 ```java
 if (amount == total && amount > 0) {
@@ -351,33 +544,39 @@ if (amount == total && amount > 0) {
 }
 ```
 
-#### Payment Conditions
+```mermaid
+flowchart TD
+    A[Enter Payment Amount] --> B{Amount Greater Than Zero?}
+    B -->|Yes| C{Amount Equals Total?}
+    C -->|Yes| D[Return true]
+    C -->|No| E[Return false]
+    B -->|No| E
 
-- Payment amount must equal the total amount.
-- Payment amount must be greater than zero.
-- Underpayment is rejected.
-- Overpayment is rejected.
-- Zero and negative payments are rejected.
+    style D fill:#047857,color:#fff
+    style E fill:#B91C1C,color:#fff
+```
 
-| Amount | Total | Expected Result | Explanation |
-|-------:|------:|:---------------:|-------------|
-| 1500 | 1500 | `true` | Exact positive payment |
-| 1000 | 1500 | `false` | Insufficient payment |
-| 2000 | 1500 | `false` | Excess payment |
-| 0 | 0 | `false` | Zero payment |
-| -100 | -100 | `false` | Negative payment |
+| Amount | Total | Expected | Explanation |
+|---:|---:|:---:|---|
+| 1500 | 1500 | true | Exact positive payment |
+| 1000 | 1500 | false | Insufficient payment |
+| 2000 | 1500 | false | Excess payment |
+| 0 | 0 | false | Zero payment |
+| -100 | -100 | false | Negative payment |
 
-> Payment validation is implemented but is currently outside the automated TestNG suite. These scenarios are intended for manual verification.
+Payment validation is outside the current automated test suite.
 
-No real financial transaction is performed.
+No actual financial transaction is performed.
 
----
+</details>
 
-### 7.5 User Logout
+<details>
+<summary><b>MODULE 05 — User Logout</b></summary>
 
-The logout module checks the supplied login status.
+<br>
 
-#### Validation Logic
+![Module](https://img.shields.io/badge/MODULE-LOGOUT-0078D4?style=for-the-badge)
+![Tests](https://img.shields.io/badge/AUTOMATED_TESTS-02-00A878?style=for-the-badge)
 
 ```java
 if (loggedIn == true) {
@@ -387,260 +586,305 @@ if (loggedIn == true) {
 }
 ```
 
-| Login Status | Expected Result | Explanation |
-|:------------:|:---------------:|-------------|
-| `true` | `true` | Logged-in user is eligible to log out. |
-| `false` | `false` | User is not currently logged in. |
+| Login Status | Expected | Explanation |
+|:---:|:---:|---|
+| true | true | User is eligible to log out |
+| false | false | User is not currently logged in |
 
-The module demonstrates boolean validation. It does not maintain or terminate an actual authenticated session.
+The module demonstrates boolean validation without maintaining an actual authenticated session.
+
+</details>
 
 ---
 
-## 🧪 08 / Automated Test Cases
+## 08 / Automated Test Cases
 
-The project contains 14 automated functional test cases implemented using TestNG.
+<div align="center">
 
-### Login Test Cases
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2500&pause=1000&color=00B8D9&center=true&vCenter=true&width=700&lines=AUTOMATED+TEST+SUITE;14+STRUCTURED+TEST+CASES;VALIDATE.+ASSERT.+VERIFY." alt="Test Suite Animation"/>
 
-| Test ID | Test Method | Test Condition | Expected Output | Type |
-|---------|-------------|----------------|:---------------:|------|
-| TC_01 | testLogin1() | Correct username and password | `true` | Positive |
-| TC_02 | testLogin2() | Incorrect password | `false` | Negative |
-| TC_03 | testLogin3() | Incorrect username | `false` | Negative |
-| TC_04 | testLogin4() | Empty credentials | `false` | Negative |
+![Total](https://img.shields.io/badge/TOTAL_TEST_CASES-14-0078D4?style=for-the-badge)
+![Positive](https://img.shields.io/badge/POSITIVE-06-00A878?style=for-the-badge)
+![Negative](https://img.shields.io/badge/NEGATIVE-08-F59E0B?style=for-the-badge)
 
-#### TC_01 — Valid Login
+</div>
+
+### Complete Test Case Matrix
+
+| ID | Test Method | Test Scenario | Expected | Type |
+|---|---|---|:---:|---|
+| TC_01 | testLogin1() | Correct credentials | true | Positive |
+| TC_02 | testLogin2() | Incorrect password | false | Negative |
+| TC_03 | testLogin3() | Incorrect username | false | Negative |
+| TC_04 | testLogin4() | Empty credentials | false | Negative |
+| TC_05 | testRegister1() | Valid registration | true | Positive |
+| TC_06 | testRegister2() | Empty registration fields | false | Negative |
+| TC_07 | testRegister3() | Email missing @ | false | Negative |
+| TC_08 | testRegister4() | Three-character password | false | Negative |
+| TC_09 | testProduct1() | Product ID 1 | true | Lower boundary |
+| TC_10 | testProduct2() | Product ID 15 | true | Positive |
+| TC_11 | testProduct3() | Product ID 30 | true | Upper boundary |
+| TC_12 | testProduct4() | Product ID 31 | false | Negative boundary |
+| TC_13 | testLogout1() | Login status true | true | Positive |
+| TC_14 | testLogout2() | Login status false | false | Negative |
+
+### Detailed Test Case Analysis
+
+<details>
+<summary><b>TC_01 — Valid Login</b></summary>
 
 - Precondition: Sample user credentials are available.
 - Action: Enter the correct username and password.
-- Expected output: `true`
+- Expected output: true.
 - Reason: Both credentials match.
-- Pass condition: Actual result equals `true`.
+- Pass condition: Actual result equals true.
 
-#### TC_02 — Invalid Password
+</details>
+
+<details>
+<summary><b>TC_02 — Invalid Password</b></summary>
 
 - Action: Enter the correct username and incorrect password.
-- Expected output: `false`
+- Expected output: false.
 - Reason: Password does not match the stored value.
-- Pass condition: Actual result equals `false`.
+- Pass condition: Actual result equals false.
 
-#### TC_03 — Invalid Username
+</details>
+
+<details>
+<summary><b>TC_03 — Invalid Username</b></summary>
 
 - Action: Enter an incorrect username and correct password.
-- Expected output: `false`
+- Expected output: false.
 - Reason: Username validation fails.
-- Pass condition: Actual result equals `false`.
+- Pass condition: Actual result equals false.
 
-#### TC_04 — Empty Credentials
+</details>
+
+<details>
+<summary><b>TC_04 — Empty Credentials</b></summary>
 
 - Action: Submit empty username and password.
-- Expected output: `false`
-- Reason: Empty credentials do not match the stored credentials.
-- Pass condition: Actual result equals `false`.
+- Expected output: false.
+- Reason: Empty credentials do not match stored credentials.
+- Pass condition: Actual result equals false.
 
----
+</details>
 
-### Registration Test Cases
-
-| Test ID | Test Method | Test Condition | Expected Output | Type |
-|---------|-------------|----------------|:---------------:|------|
-| TC_05 | testRegister1() | Valid registration details | `true` | Positive |
-| TC_06 | testRegister2() | All fields empty | `false` | Negative |
-| TC_07 | testRegister3() | Email missing @ symbol | `false` | Negative |
-| TC_08 | testRegister4() | Password contains 3 characters | `false` | Negative |
-
-#### TC_05 — Valid Registration
+<details>
+<summary><b>TC_05 — Valid Registration</b></summary>
 
 - Action: Enter a nonempty username, acceptable email and password of at least six characters.
-- Expected output: `true`
+- Expected output: true.
 - Reason: All registration conditions are satisfied.
-- Pass condition: Actual result equals `true`.
+- Pass condition: Actual result equals true.
 
-#### TC_06 — Empty Registration Fields
+</details>
+
+<details>
+<summary><b>TC_06 — Empty Registration Fields</b></summary>
 
 - Action: Submit empty registration details.
-- Expected output: `false`
+- Expected output: false.
 - Reason: Mandatory validation conditions are not satisfied.
-- Pass condition: Actual result equals `false`.
+- Pass condition: Actual result equals false.
 
-#### TC_07 — Invalid Email
+</details>
+
+<details>
+<summary><b>TC_07 — Invalid Email</b></summary>
 
 - Action: Enter an email address without the @ symbol.
-- Expected output: `false`
+- Expected output: false.
 - Reason: Email validation fails.
-- Pass condition: Actual result equals `false`.
+- Pass condition: Actual result equals false.
 
-#### TC_08 — Short Password
+</details>
 
-- Action: Enter a password containing only three characters.
-- Expected output: `false`
+<details>
+<summary><b>TC_08 — Short Password</b></summary>
+
+- Action: Enter a three-character password.
+- Expected output: false.
 - Reason: Password length is below six characters.
-- Pass condition: Actual result equals `false`.
+- Pass condition: Actual result equals false.
 
----
+</details>
 
-### Product Test Cases
+<details>
+<summary><b>TC_09 — Minimum Product ID</b></summary>
 
-| Test ID | Test Method | Input | Expected Output | Type |
-|---------|-------------|:-----:|:---------------:|------|
-| TC_09 | testProduct1() | 1 | `true` | Lower boundary |
-| TC_10 | testProduct2() | 15 | `true` | Positive |
-| TC_11 | testProduct3() | 30 | `true` | Upper boundary |
-| TC_12 | testProduct4() | 31 | `false` | Negative boundary |
-
-#### TC_09 — Minimum Product ID
-
-- Input: `1`
-- Expected output: `true`
+- Input: 1.
+- Expected output: true.
 - Reason: Product ID 1 is the minimum accepted value.
-- Pass condition: Actual result equals `true`.
+- Pass condition: Actual result equals true.
 
-#### TC_10 — Valid Product ID
+</details>
 
-- Input: `15`
-- Expected output: `true`
-- Reason: Product ID 15 lies within the valid range.
-- Pass condition: Actual result equals `true`.
+<details>
+<summary><b>TC_10 — Valid Product ID</b></summary>
 
-#### TC_11 — Maximum Product ID
+- Input: 15.
+- Expected output: true.
+- Reason: Product ID 15 lies within the permitted range.
+- Pass condition: Actual result equals true.
 
-- Input: `30`
-- Expected output: `true`
+</details>
+
+<details>
+<summary><b>TC_11 — Maximum Product ID</b></summary>
+
+- Input: 30.
+- Expected output: true.
 - Reason: Product ID 30 is the maximum accepted value.
-- Pass condition: Actual result equals `true`.
+- Pass condition: Actual result equals true.
 
-#### TC_12 — Invalid Product ID
+</details>
 
-- Input: `31`
-- Expected output: `false`
+<details>
+<summary><b>TC_12 — Invalid Product ID</b></summary>
+
+- Input: 31.
+- Expected output: false.
 - Reason: Product ID exceeds the maximum permitted value.
-- Pass condition: Actual result equals `false`.
+- Pass condition: Actual result equals false.
 
----
+</details>
 
-### Logout Test Cases
-
-| Test ID | Test Method | Input | Expected Output | Type |
-|---------|-------------|:-----:|:---------------:|------|
-| TC_13 | testLogout1() | `true` | `true` | Positive |
-| TC_14 | testLogout2() | `false` | `false` | Negative |
-
-#### TC_13 — Successful Logout Validation
+<details>
+<summary><b>TC_13 — Successful Logout Validation</b></summary>
 
 - Precondition: Supplied login status is true.
 - Action: Call the logout method.
-- Expected output: `true`
-- Reason: The supplied status indicates a logged-in user.
-- Pass condition: Actual result equals `true`.
+- Expected output: true.
+- Reason: Supplied status indicates a logged-in user.
+- Pass condition: Actual result equals true.
 
-#### TC_14 — Logout Without Login
+</details>
+
+<details>
+<summary><b>TC_14 — Logout Without Login</b></summary>
 
 - Precondition: Supplied login status is false.
 - Action: Call the logout method.
-- Expected output: `false`
-- Reason: The supplied status indicates that the user is not logged in.
-- Pass condition: Actual result equals `false`.
+- Expected output: false.
+- Reason: Supplied status indicates that the user is not logged in.
+- Pass condition: Actual result equals false.
+
+</details>
 
 ---
 
-## 💳 09 / Manual Payment Test Scenarios
+## 09 / Manual Payment Test Scenarios
 
-The following payment test cases are proposed for manual verification.
+<div align="center">
+
+![Scenarios](https://img.shields.io/badge/MANUAL_SCENARIOS-05-0078D4?style=for-the-badge)
+![Status](https://img.shields.io/badge/EXECUTION-NOT_RECORDED-F59E0B?style=for-the-badge)
+
+</div>
 
 | Test ID | Amount | Total | Expected | Execution Status |
-|---------|-------:|------:|:--------:|------------------|
-| MP_01 | 1500 | 1500 | `true` | Not recorded |
-| MP_02 | 1000 | 1500 | `false` | Not recorded |
-| MP_03 | 2000 | 1500 | `false` | Not recorded |
-| MP_04 | 0 | 0 | `false` | Not recorded |
-| MP_05 | -100 | -100 | `false` | Not recorded |
+|---|---:|---:|:---:|---|
+| MP_01 | 1500 | 1500 | true | Not recorded |
+| MP_02 | 1000 | 1500 | false | Not recorded |
+| MP_03 | 2000 | 1500 | false | Not recorded |
+| MP_04 | 0 | 0 | false | Not recorded |
+| MP_05 | -100 | -100 | false | Not recorded |
 
-### Testing Approach
+These scenarios verify exact payments, underpayments, overpayments, zero payments and negative payments.
 
-- Verify successful validation with an exact positive amount.
-- Verify rejection of insufficient payments.
-- Verify rejection of excessive payments.
-- Verify rejection of zero payments.
-- Verify rejection of negative payments.
+They are proposed manual verification scenarios, not confirmed execution results.
 
 ---
 
-## 🔬 10 / Testing Techniques
+## 10 / Testing Techniques
 
-### Functional Testing
+```mermaid
+mindmap
+  root((Software Testing))
+    Functional Testing
+      Login
+      Registration
+      Products
+      Logout
+    Positive Testing
+      Valid Inputs
+    Negative Testing
+      Invalid Inputs
+    Boundary Value Analysis
+      Minimum
+      Maximum
+      Outside Range
+    Equivalence Partitioning
+      Valid Partition
+      Invalid Partition
+    Unit Level Testing
+      Java Methods
+      TestNG Assertions
+```
 
-Verifies whether application methods behave according to their defined requirements.
+| Technique | Purpose | Example |
+|---|---|---|
+| Functional Testing | Verify defined functionality | Login validation |
+| Positive Testing | Verify valid inputs | product(15) |
+| Negative Testing | Verify invalid inputs | product(31) |
+| Boundary Value Analysis | Verify selected limits | 1, 30 and 31 |
+| Equivalence Partitioning | Divide input into valid and invalid groups | IDs 1–30 versus outside range |
+| Unit-Level Testing | Verify individual methods | Java service methods |
+| Assertion-Based Testing | Compare actual and expected results | assertEquals() |
 
-### Positive Testing
-
-Uses valid inputs to verify successful application behaviour.
-
-Example:
+### Assertion Example
 
 ```java
-service.product(15);
+boolean result = service.product(15);
+
+Assert.assertEquals(result, true);
 ```
 
-Expected result:
-
-```text
-true
-```
-
-### Negative Testing
-
-Uses invalid inputs to verify that incorrect operations are rejected.
-
-Example:
-
-```java
-service.product(31);
-```
-
-Expected result:
-
-```text
-false
-```
-
-### Boundary Value Analysis
-
-Tests values at or near the permitted limits.
-
-Example:
-
-```text
-1  → Minimum valid boundary
-30 → Maximum valid boundary
-31 → Invalid upper boundary
-```
-
-### Equivalence Partitioning
-
-Divides inputs into valid and invalid groups.
-
-```text
-Valid partition   : Product IDs 1 to 30
-Invalid partition : Product IDs below 1 or above 30
-```
-
-### Unit-Level Testing
-
-Tests individual Java methods directly without depending on a browser, database or graphical interface.
+A negative test is successful when the application correctly rejects invalid input and returns the expected false result.
 
 ---
 
-## 🔄 11 / TestNG Execution Lifecycle
+## 11 / TestNG Execution Lifecycle
 
-The project uses three important TestNG annotations.
+```mermaid
+sequenceDiagram
+    participant M as Maven
+    participant T as TestNG
+    participant S as EcommerceService
+    participant A as Assertions
 
-| Annotation | Purpose |
-|------------|---------|
-| @BeforeMethod | Executes before every test method. |
-| @Test | Identifies an automated test method. |
-| @AfterMethod | Executes after every test method. |
+    M->>T: Initialize Test Suite
 
-### BeforeMethod
+    loop Each Test Method
+        T->>T: BeforeMethod
+        T->>S: Execute Application Method
+        S-->>T: Return Actual Result
+        T->>A: Compare Actual and Expected
+
+        alt Results Match
+            A-->>T: Test Passed
+        else Results Do Not Match
+            A-->>T: Assertion Failed
+        end
+
+        T->>T: AfterMethod
+    end
+
+    T-->>M: Generate Test Summary
+```
+
+### TestNG Annotations
+
+| Annotation | Responsibility |
+|---|---|
+| @BeforeMethod | Executes before each test method |
+| @Test | Identifies an automated test method |
+| @AfterMethod | Executes after each test method |
+
+<details>
+<summary><b>View BeforeMethod Implementation</b></summary>
 
 ```java
 @BeforeMethod
@@ -649,17 +893,12 @@ public void beforeTest() {
 }
 ```
 
-Output:
+This method indicates that an individual test is about to execute.
 
-```text
-Test Case Started
-```
+</details>
 
-This message indicates that an individual test is about to execute.
-
-### Test Method
-
-Illustrative product test:
+<details>
+<summary><b>View Test Method Implementation</b></summary>
 
 ```java
 @Test
@@ -673,7 +912,12 @@ public void testProduct2() {
 }
 ```
 
-### AfterMethod
+The test invokes the application method and compares the returned result against the expected result.
+
+</details>
+
+<details>
+<summary><b>View AfterMethod Implementation</b></summary>
 
 ```java
 @AfterMethod(alwaysRun = true)
@@ -684,85 +928,79 @@ public void afterTest() {
 }
 ```
 
-Output:
+The alwaysRun configuration allows the after-method operation to execute even when a test fails.
 
-```text
-Test Case Completed
-```
+</details>
 
-The `alwaysRun = true` configuration allows the after-method operation to execute even when a test fails.
-
-### Execution Flow
+### Automated Execution Pipeline
 
 ```mermaid
 flowchart TD
-    A[Start Maven Test] --> B[Load TestNG]
-    B --> C[BeforeMethod]
-    C --> D[Execute Test Method]
-    D --> E[Compare Actual and Expected]
-    E --> F{Results Match?}
-    F -->|Yes| G[Test Passed]
-    F -->|No| H[Assertion Failed]
-    G --> I[AfterMethod]
-    H --> I
-    I --> J{More Tests?}
-    J -->|Yes| C
-    J -->|No| K[Generate Test Report]
+    A[Start Maven Test] --> B[Resolve Dependencies]
+    B --> C[Compile Java Sources]
+    C --> D[Initialize TestNG]
+    D --> E[BeforeMethod]
+    E --> F[Execute Test]
+    F --> G{Assertion Matches?}
+    G -->|Yes| H[Test Passed]
+    G -->|No| I[Test Failed]
+    H --> J[AfterMethod]
+    I --> J
+    J --> K{More Tests?}
+    K -->|Yes| E
+    K -->|No| L[Generate Test Reports]
+
+    style A fill:#003B73,color:#fff
+    style H fill:#047857,color:#fff
+    style I fill:#B91C1C,color:#fff
+    style L fill:#007EA7,color:#fff
 ```
 
 ---
 
-## 🚀 12 / Installation and Execution
+## 12 / Installation and Execution
 
-### Prerequisites
+<div align="center">
 
-Ensure the following software is available:
+![JDK](https://img.shields.io/badge/REQUIRED-JDK_17%2B-ED8B00?style=for-the-badge)
+![Maven](https://img.shields.io/badge/REQUIRED-MAVEN-C71A36?style=for-the-badge)
+![Git](https://img.shields.io/badge/REQUIRED-GIT-F05032?style=for-the-badge)
 
-- Java Development Kit 17 or compatible newer JDK
-- Apache Maven
-- Git
-- Eclipse IDE (optional for command-line execution)
+</div>
 
-### Step 1 — Clone Repository
+### Step 01 — Clone Repository
 
 ```bash
 git clone https://github.com/malvii-vikas-06/Ecommerce-TestNG-Automation.git
 ```
 
-### Step 2 — Open Project Directory
+### Step 02 — Open Project Directory
 
 ```bash
 cd Ecommerce-TestNG-Automation
 ```
 
-### Step 3 — Verify Java
+### Step 03 — Verify Java
 
 ```bash
 java -version
 ```
 
-### Step 4 — Verify Maven
+### Step 04 — Verify Maven
 
 ```bash
 mvn -version
 ```
 
-### Step 5 — Execute Automated Tests
+### Step 05 — Execute Automated Tests
 
 ```bash
 mvn clean test
 ```
 
-This command:
+This command removes previously generated build files, resolves dependencies, compiles Java classes, executes the automated test suite and generates test reports.
 
-1. Removes previously generated build files.
-2. Downloads required dependencies if necessary.
-3. Compiles Java application classes.
-4. Compiles TestNG test classes.
-5. Executes the automated test suite.
-6. Generates test execution reports.
-
-### Execute Only EcommerceTest
+### Execute a Specific Test Class
 
 ```bash
 mvn -Dtest=EcommerceTest test
@@ -774,9 +1012,10 @@ mvn -Dtest=EcommerceTest test
 mvn "-Dtest=EcommerceTest#testProduct2" test
 ```
 
----
+<details>
+<summary><b>Alternative Execution — Eclipse IDE</b></summary>
 
-### Running Through Eclipse IDE
+<br>
 
 1. Open Eclipse IDE.
 2. Select File → Import.
@@ -796,15 +1035,24 @@ Right-click Project
     → Update Project
 ```
 
+</details>
+
 ---
 
-## 📟 13 / Console Output and Result Explanation
+## 13 / Console Output and Result Explanation
 
-The following is an illustrative successful console output. Exact message wording and execution order may vary.
+<div align="center">
 
-### Successful Login Test
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2300&pause=900&color=00A878&center=true&vCenter=true&width=700&lines=%24+mvn+clean+test;Resolving+Maven+Dependencies...;Compiling+Java+Source+Files...;Executing+TestNG+Test+Suite...;Generating+Test+Execution+Reports..." alt="Terminal Execution Animation"/>
 
-```text
+</div>
+
+> The animation and outputs below illustrate the expected execution process. They are not live test results.
+
+<details>
+<summary><b>Console Output 01 — Successful Login</b></summary>
+
+```console
 Test Case Started
 Valid Login Test Passed
 Test Case Completed
@@ -818,9 +1066,12 @@ Explanation:
 - The assertion matches the expected result.
 - The test completes successfully.
 
-### Invalid Password Test
+</details>
 
-```text
+<details>
+<summary><b>Console Output 02 — Invalid Password</b></summary>
+
+```console
 Test Case Started
 Invalid Password Test Passed
 Test Case Completed
@@ -831,11 +1082,14 @@ Explanation:
 - An incorrect password is supplied.
 - The login method returns false.
 - The expected result is also false.
-- The negative test therefore passes.
+- The negative test passes.
 
-### Product Validation Test
+</details>
 
-```text
+<details>
+<summary><b>Console Output 03 — Product Validation</b></summary>
+
+```console
 Test Case Started
 Valid Product Test Passed
 Test Case Completed
@@ -847,11 +1101,13 @@ Explanation:
 - The product method returns true.
 - The assertion succeeds.
 
-### Expected Successful Maven Summary
+</details>
 
-```text
+### Expected Maven Execution Summary
+
+```console
 [INFO] -------------------------------------------------------
-[INFO] T E S T S
+[INFO]                     T E S T S
 [INFO] -------------------------------------------------------
 
 [INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0
@@ -861,74 +1117,73 @@ Explanation:
 [INFO] -------------------------------------------------------
 ```
 
+<div align="center">
+
+![Expected Tests](https://img.shields.io/badge/EXPECTED_TESTS-14%2F14-0078D4?style=for-the-badge)
+![Expected Failures](https://img.shields.io/badge/EXPECTED_FAILURES-00-00A878?style=for-the-badge)
+![Expected Errors](https://img.shields.io/badge/EXPECTED_ERRORS-00-00A878?style=for-the-badge)
+
+</div>
+
 ### Understanding the Maven Output
 
 | Output | Meaning |
-|--------|---------|
-| Tests run: 14 | Fourteen automated tests were executed. |
-| Failures: 0 | No assertion failures occurred. |
-| Errors: 0 | No execution errors were reported. |
-| Skipped: 0 | No tests were skipped. |
-| BUILD SUCCESS | Maven completed the requested build successfully. |
+|---|---|
+| Tests run: 14 | Fourteen automated tests were executed |
+| Failures: 0 | No assertion failures occurred |
+| Errors: 0 | No execution errors were reported |
+| Skipped: 0 | No tests were skipped |
+| BUILD SUCCESS | Maven completed the requested build |
 
-### Understanding Assertions
-
-```java
-Assert.assertEquals(actualResult, expectedResult);
-```
-
-The first parameter represents the actual result returned by the application.
-
-The second parameter represents the expected result defined by the tester.
+### Assertion Decision Matrix
 
 | Actual Result | Expected Result | Test Status |
-|:-------------:|:---------------:|:-----------:|
+|:---:|:---:|:---:|
 | true | true | PASS |
 | false | false | PASS |
 | true | false | FAIL |
 | false | true | FAIL |
 
-> A false application result does not automatically indicate a failed test. A negative test passes when the application correctly rejects invalid input.
+```mermaid
+flowchart LR
+    A[Actual Result] --> C{Compare Results}
+    B[Expected Result] --> C
+    C -->|Match| D[PASS]
+    C -->|Mismatch| E[FAIL]
 
-### Example of an Assertion Failure
-
-```text
-Expected Result : true
-Actual Result   : false
-Test Status     : FAIL
+    style D fill:#047857,color:#fff
+    style E fill:#B91C1C,color:#fff
 ```
-
-This indicates that the application's actual behaviour does not match the expected behaviour.
 
 ### Test Pass Percentage
 
 ```text
 Pass Percentage = (Passed Tests / Executed Tests) × 100
-```
 
-If all fourteen tests pass:
+Illustrative Example:
 
-```text
+Passed Tests    : 14
+Executed Tests  : 14
+
 Pass Percentage = (14 / 14) × 100
-
-Pass Percentage = 100%
+                = 100%
 ```
+
+<div align="center">
+
+![Expected Pass Rate](https://img.shields.io/badge/ILLUSTRATIVE_PASS_RATE-100%25-00A878?style=for-the-badge)
+
+</div>
 
 A previous implementation successfully executed all 14 tests. The latest simplified implementation should be rerun to confirm its current results.
 
-A 100% test pass rate does not imply 100% application or source-code coverage.
+A 100% pass rate does not imply complete application coverage or source-code coverage.
 
 ---
 
-## 📈 14 / Test Execution Reports
+## 14 / Test Execution Reports
 
-After running the Maven test command, reports are generated inside:
-
-```text
-target/surefire-reports/
-```
-
-Depending on the test configuration, generated files may include:
+Maven Surefire generates reports after executing the automated test suite.
 
 ```text
 target/
@@ -937,7 +1192,19 @@ target/
     └── *.txt
 ```
 
-These reports provide information about:
+```mermaid
+flowchart LR
+    A[TestNG Execution] --> B[Maven Surefire]
+    B --> C[XML Reports]
+    B --> D[Text Reports]
+    C --> E[Result Analysis]
+    D --> E
+
+    style A fill:#003B73,color:#fff
+    style E fill:#047857,color:#fff
+```
+
+Reports may include:
 
 - Executed test cases
 - Passed and failed tests
@@ -950,9 +1217,20 @@ The target directory is excluded from Git because Maven regenerates it automatic
 
 ---
 
-## 📄 15 / Project Documentation
+## 15 / Project Documentation
 
-The complete project documentation includes:
+<div align="center">
+
+<img src="https://img.icons8.com/fluency/96/pdf.png" width="75" alt="PDF Documentation"/>
+
+### Complete Technical Project Documentation
+
+[![Open PDF](https://img.shields.io/badge/OPEN-PROJECT_DOCUMENTATION-D32F2F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](docs/Ecommerce_Project_Documentation.pdf)
+
+</div>
+
+<details>
+<summary><b>Explore Documentation Contents</b></summary>
 
 - Project overview
 - Problem statement
@@ -969,17 +1247,14 @@ The complete project documentation includes:
 - Project limitations
 - Future enhancements
 
-<div align="center">
-
-[![View Documentation](https://img.shields.io/badge/View_Project_Documentation-PDF-D32F2F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](docs/Ecommerce_Project_Documentation.pdf)
-
-</div>
+</details>
 
 ---
 
-## 🔮 16 / Limitations and Future Enhancements
+## 16 / Limitations and Future Enhancements
 
-### Current Limitations
+<details>
+<summary><b>Current Project Limitations</b></summary>
 
 - No graphical user interface.
 - No database connectivity.
@@ -993,50 +1268,105 @@ The complete project documentation includes:
 - No browser-based automation.
 - No complete code coverage measurement.
 
-### Future Enhancements
+</details>
 
-- [ ] Add automated payment test cases.
-- [ ] Add TestNG DataProvider for data-driven testing.
-- [ ] Implement complete boundary value coverage.
-- [ ] Add null and whitespace validation.
-- [ ] Implement database connectivity.
-- [ ] Implement secure user authentication.
-- [ ] Introduce shopping cart functionality.
-- [ ] Use BigDecimal for currency calculations.
-- [ ] Improve test isolation.
-- [ ] Integrate Selenium WebDriver.
-- [ ] Generate advanced HTML test reports.
-- [ ] Integrate GitHub Actions for continuous testing.
-- [ ] Add JaCoCo code coverage reports.
+### Development Roadmap
+
+```mermaid
+flowchart LR
+    A[Core Java] --> B[OOP Architecture]
+    B --> C[TestNG Automation]
+    C --> D[Maven Reports]
+    D -.-> E[Data Driven Testing]
+    E -.-> F[Selenium]
+    F -.-> G[Continuous Integration]
+
+    style A fill:#047857,color:#fff
+    style B fill:#047857,color:#fff
+    style C fill:#047857,color:#fff
+    style D fill:#047857,color:#fff
+    style E fill:#334155,color:#fff
+    style F fill:#334155,color:#fff
+    style G fill:#334155,color:#fff
+```
+
+### Implemented Features
+
+- [x] Core Java application
+- [x] Object-Oriented Programming architecture
+- [x] Login validation
+- [x] Registration validation
+- [x] Product validation
+- [x] Payment validation logic
+- [x] Logout validation
+- [x] Maven dependency configuration
+- [x] TestNG automated test cases
+- [x] Technical documentation
+
+### Planned Enhancements
+
+- [ ] Automated payment test cases
+- [ ] TestNG DataProvider
+- [ ] Complete boundary value coverage
+- [ ] Null and whitespace validation
+- [ ] Database connectivity
+- [ ] Secure authentication
+- [ ] Shopping cart functionality
+- [ ] BigDecimal currency calculations
+- [ ] Improved test isolation
+- [ ] Selenium WebDriver integration
+- [ ] Advanced HTML reports
+- [ ] GitHub Actions continuous testing
+- [ ] JaCoCo code coverage reports
 
 ---
 
-## 👨‍💻 17 / Developer
+## 17 / Developer
 
 <div align="center">
 
-### Vikas Malviya
+<img src="https://github.com/malvii-vikas-06.png" width="130" alt="Vikas Malviya"/>
 
-**Computer Science Student | Aspiring Software Tester**
+### VIKAS MALVIYA
 
-Manual Testing • Automation Testing • Java • TestNG • Maven
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=1000&color=00B8D9&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Aspiring+Software+Tester;Manual+%26+Automation+Testing;Java+%7C+TestNG+%7C+Maven;Building+Quality+Through+Testing" alt="Developer Animation"/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-malvii--vikas--06-181717?style=for-the-badge&logo=github)](https://github.com/malvii-vikas-06)
+<br>
 
-[![Portfolio](https://img.shields.io/badge/Personal_Portfolio-Visit_Website-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://malvii-vikas-06.github.io/)
+![Manual Testing](https://img.shields.io/badge/Manual_Testing-0078D4?style=flat-square)
+![Automation](https://img.shields.io/badge/Automation_Testing-00A878?style=flat-square)
+![Java](https://img.shields.io/badge/Core_Java-ED8B00?style=flat-square)
+![TestNG](https://img.shields.io/badge/TestNG-25A162?style=flat-square)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square)
+
+<br>
+
+[![GitHub](https://img.shields.io/badge/GITHUB-malvii--vikas--06-181717?style=for-the-badge&logo=github)](https://github.com/malvii-vikas-06)
+
+[![Portfolio](https://img.shields.io/badge/EXPLORE-PERSONAL_PORTFOLIO-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://malvii-vikas-06.github.io/)
 
 </div>
 
 ---
 
-## 🎓 18 / Learning Outcomes
+## 18 / Learning Outcomes
+
+<div align="center">
+
+![Java](https://img.shields.io/badge/JAVA-PROGRAMMING-ED8B00?style=for-the-badge)
+![OOP](https://img.shields.io/badge/OOP-ARCHITECTURE-0078D4?style=for-the-badge)
+![Testing](https://img.shields.io/badge/SOFTWARE-TESTING-00A878?style=for-the-badge)
+![Automation](https://img.shields.io/badge/TEST-AUTOMATION-007EA7?style=for-the-badge)
+
+</div>
 
 Through this project, the following practical skills were developed:
 
-- Java programming and OOP.
+- Java programming and Object-Oriented Programming.
 - Functional test case design.
 - Positive and negative testing.
 - Boundary value analysis.
+- Equivalence partitioning.
 - TestNG annotations and assertions.
 - Maven dependency management.
 - Automated test execution.
@@ -1046,19 +1376,60 @@ Through this project, the following practical skills were developed:
 
 ---
 
+## 19 / Live Repository Analytics
+
 <div align="center">
 
-### ⭐ Quality is not an assumption. It is verified through testing.
+![Stars](https://img.shields.io/github/stars/malvii-vikas-06/Ecommerce-TestNG-Automation?style=for-the-badge&color=EAB308&logo=github)
+![Forks](https://img.shields.io/github/forks/malvii-vikas-06/Ecommerce-TestNG-Automation?style=for-the-badge&color=0078D4&logo=github)
+![Issues](https://img.shields.io/github/issues/malvii-vikas-06/Ecommerce-TestNG-Automation?style=for-the-badge&color=00A878)
+
+<br>
+
+![Repository Size](https://img.shields.io/github/repo-size/malvii-vikas-06/Ecommerce-TestNG-Automation?style=for-the-badge&color=003B73)
+![Last Commit](https://img.shields.io/github/last-commit/malvii-vikas-06/Ecommerce-TestNG-Automation?style=for-the-badge&color=007EA7)
+![Language](https://img.shields.io/github/languages/top/malvii-vikas-06/Ecommerce-TestNG-Automation?style=for-the-badge&color=ED8B00)
+
+<br>
+
+![Commit Activity](https://img.shields.io/github/commit-activity/m/malvii-vikas-06/Ecommerce-TestNG-Automation?style=flat-square&color=00A878)
+![Language Count](https://img.shields.io/github/languages/count/malvii-vikas-06/Ecommerce-TestNG-Automation?style=flat-square&color=0078D4)
+
+</div>
+
+Repository badges update automatically using publicly available GitHub repository information.
+
+---
+
+## 20 / Technical References
+
+| Resource | Official Documentation |
+|---|---|
+| Java | [Oracle Java Documentation](https://docs.oracle.com/en/java/) |
+| Maven | [Apache Maven](https://maven.apache.org/) |
+| TestNG | [TestNG Documentation](https://testng.org/) |
+| Surefire | [Maven Surefire Plugin](https://maven.apache.org/surefire/maven-surefire-plugin/) |
+| Eclipse | [Eclipse Documentation](https://help.eclipse.org/) |
+| GitHub | [GitHub Documentation](https://docs.github.com/) |
+
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00B8D9&center=true&vCenter=true&width=750&lines=Quality+Is+Verified+Through+Testing.;Every+Test+Makes+Software+Better.;Build.+Validate.+Automate.+Improve.;Thank+You+For+Exploring+This+Project." alt="Animated Footer"/>
+
+### Quality is not an assumption. It is verified through testing.
 
 If you find this project useful, consider starring the repository.
 
-![Repository Stars](https://img.shields.io/github/stars/malvii-vikas-06/Ecommerce-TestNG-Automation?style=flat-square)
-![Repository Size](https://img.shields.io/github/repo-size/malvii-vikas-06/Ecommerce-TestNG-Automation?style=flat-square)
-![Last Commit](https://img.shields.io/github/last-commit/malvii-vikas-06/Ecommerce-TestNG-Automation?style=flat-square)
-![Languages](https://img.shields.io/github/languages/top/malvii-vikas-06/Ecommerce-TestNG-Automation?style=flat-square)
+[![Star Repository](https://img.shields.io/badge/STAR-THIS_REPOSITORY-EAB308?style=for-the-badge&logo=github&logoColor=white)](https://github.com/malvii-vikas-06/Ecommerce-TestNG-Automation)
+
+<br>
 
 **Designed and Developed by Vikas Malviya**
 
 Copyright © 2026 Vikas Malviya
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,30:003B73,70:007EA7,100:00D4AA&height=150&section=footer" width="100%" alt="Footer Banner"/>
 
 </div>
